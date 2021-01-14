@@ -1,6 +1,3 @@
-This is some text.
-
-## Main page
 The post-login landing page.
 
 ### Normal users
