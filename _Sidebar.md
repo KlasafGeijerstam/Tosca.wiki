@@ -1,5 +1,6 @@
-[[Group page]]
-- [[Queue slots page]]
+- [[Group page]]
+ - [[Queue slots page]]
   - [[Queue slot page]]
 
-[[Signups page]]
+- [[Signups page]]
+ - [[Signup slot page]]
