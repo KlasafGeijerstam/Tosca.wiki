@@ -1,7 +1,7 @@
 ## Normal user
 * Show signups.
 * Sign up.
-* Unsign up.
+* Unsign.
 
 ## Moderator (of group)
 * Remove user signup.
