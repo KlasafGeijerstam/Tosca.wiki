@@ -8,3 +8,4 @@
 * Claim signed up user.
 * Remove signed up user.
 * Send moderator message to user.
+* Clear queue.
